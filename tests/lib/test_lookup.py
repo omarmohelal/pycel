@@ -213,6 +213,12 @@ class TestIndex:
             (test_data_row, 2, 2, REF_ERROR),
             (test_data_col, 1, 3, REF_ERROR),
 
+            # 0 gives the whole row or column, also for a single one
+            (test_data_row, 1, 0, test_data_row),
+            (test_data_row, 2, 0, REF_ERROR),
+            (test_data_col, 0, 1, test_data_col),
+            (test_data_col, 0, 2, REF_ERROR),
+
             # fractions round down
             (test_data_all, 2.9, 2, 3),
             (test_data_all, 1, 1.5, 0),

@@ -145,6 +145,8 @@ Fixed
 * Fixed ROUND(), ROUNDUP(), ROUNDDOWN() and TRUNC() raising decimal.InvalidOperation
   with numpy 2 for the result of SUMPRODUCT(), SLOPE(), INTERCEPT(), FORECAST(),
   TREND() or LINEST()
+* Fixed INDEX() returning one value instead of the whole row or column for a 0
+  argument on a single row or column (=SUM(INDEX(A1:A3,0,1)) sums all three)
 
 Security
 --------
